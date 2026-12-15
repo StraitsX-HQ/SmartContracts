@@ -23,10 +23,10 @@ Checks:
 
 ## Branch
 
-Create your branch from the project root before you change any code. Name it with your name and birthday:
+Create your branch from the project root before you change any code. 
 
 ```bash
-git checkout -b John-david-1998-03-01
+git checkout -b [your name]
 ```
 
 ## Backend API and contract check
